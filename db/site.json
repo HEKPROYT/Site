@@ -4,8 +4,12 @@
   "theme": "light",
   "logoRelUrl": "./uploads/logo_1795939406918_3667.jpg",
   "logoRawUrl": "https://raw.githubusercontent.com/HEKPROYT/Site/main/uploads/logo_1795939406918_3667.jpg",
-  "annEnabled": true,
-  "annStyle": "blue",
-  "annTitle": "DUYURU",
-  "annText": "K"
+  "bannerEnabled": true,
+  "bannerTitle": "Hoş Geldiniz!",
+  "bannerSub": "En yeni videolar, belgeler ve güncel duyurular burada.",
+  "bannerBtnText": "",
+  "bannerBtnUrl": "",
+  "bannerColor": "blue",
+  "bannerRelUrl": "",
+  "bannerRawUrl": ""
 }
