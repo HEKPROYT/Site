@@ -1,9 +1,9 @@
 {
   "siteTitle": "Özel Web Sitem",
   "siteDesc": "Videolarım, fotoğraflarım ve belgelerim.",
-  "theme": "dark",
-  "logoRelUrl": "",
-  "logoRawUrl": "",
+  "theme": "light",
+  "logoRelUrl": "./uploads/logo_1795939406918_3667.jpg",
+  "logoRawUrl": "https://raw.githubusercontent.com/HEKPROYT/Site/main/uploads/logo_1795939406918_3667.jpg",
   "annEnabled": false,
   "annStyle": "blue",
   "annTitle": "DUYURU",
