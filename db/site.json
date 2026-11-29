@@ -1,7 +1,7 @@
 {
   "siteTitle": "Özel Web Sitem",
   "siteDesc": "Videolarım, fotoğraflarım ve belgelerim.",
-  "theme": "light",
+  "theme": "dark",
   "logoRelUrl": "./uploads/logo_1795939406918_3667.jpg",
   "logoRawUrl": "https://raw.githubusercontent.com/HEKPROYT/Site/main/uploads/logo_1795939406918_3667.jpg",
   "bannerEnabled": true,
