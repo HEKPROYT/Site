@@ -3,164 +3,185 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Özel Web Sitem</title>
-  <link rel="icon" href="./uploads/logo_1795939406918_3667.jpg" />
+  <title>Benim Web Sitem</title>
   <style>
-    :root {
-      --bg: #090d16;
-      --surface: #111827;
-      --surface-2: #1e293b;
-      --text: #f8fafc;
-      --muted: #94a3b8;
-      --border: #1f2937;
-    }
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif; background: var(--bg); color: var(--text); line-height: 1.5; }
-    .navbar { position: sticky; top: 0; z-index: 40; background: var(--surface); border-bottom: 1px solid var(--border); }
-    .nav-inner { max-width: 1160px; margin: 0 auto; padding: 12px 20px; display: flex; align-items: center; justify-content: space-between; gap: 14px; flex-wrap: wrap; }
-    .brand { font-size: 1.2rem; font-weight: 800; display: flex; align-items: center; gap: 10px; }
-    .brand-dot { width: 14px; height: 14px; border-radius: 50%; background: linear-gradient(135deg, #3b82f6, #8b5cf6); }
-    .search-input { background: var(--surface-2); border: 1px solid var(--border); color: var(--text); padding: 8px 15px; border-radius: 999px; outline: none; font-size: 0.88rem; width: 240px; }
-    .banner-wrap { max-width: 1160px; margin: 22px auto 6px; padding: 0 20px; }
-    .site-banner { position: relative; border-radius: 18px; overflow: hidden; min-height: 240px; display: flex; align-items: center; padding: 36px; color: #fff; background-size: cover; background-position: center; border: 1px solid var(--border); }
-    .banner-overlay { position: absolute; inset: 0; background: linear-gradient(90deg, rgba(9,13,22,0.82) 0%, rgba(9,13,22,0.4) 100%); }
-    .banner-content { position: relative; z-index: 2; max-width: 620px; }
-    .banner-content h1 { font-size: 2rem; font-weight: 800; margin-bottom: 8px; }
-    .banner-content p { font-size: 1rem; opacity: 0.92; margin-bottom: 16px; }
-    .banner-cta { display: inline-block; background: #2563eb; color: #fff; text-decoration: none; padding: 10px 18px; border-radius: 10px; font-weight: 700; font-size: 0.92rem; }
-    .hero { max-width: 1160px; margin: 26px auto 10px; padding: 0 20px; }
-    .hero h1 { font-size: 1.7rem; font-weight: 800; margin-bottom: 4px; }
-    .hero p { color: var(--muted); font-size: 0.96rem; }
-    .grid { max-width: 1160px; margin: 20px auto 60px; padding: 0 20px; display: grid; grid-template-columns: repeat(auto-fill, minmax(310px, 1fr)); gap: 20px; }
-    .card { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; overflow: hidden; display: flex; flex-direction: column; transition: transform 0.2s; }
-    .card:hover { transform: translateY(-2px); }
-    .ann-post-bar { padding: 10px 16px; color: #fff; font-size: 0.8rem; font-weight: 800; display: flex; justify-content: space-between; align-items: center; gap: 8px; }
-    .media-wrap { background: #0f172a; aspect-ratio: 16 / 10; display: flex; align-items: center; justify-content: center; cursor: pointer; color: #fff; }
-    .media-wrap img, .media-wrap video { width: 100%; height: 100%; object-fit: cover; display: block; }
-    .doc-tile { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px; padding: 16px; text-align: center; width: 100%; height: 100%; background: linear-gradient(135deg, #1e293b, #0f172a); }
-    .doc-pill { padding: 5px 12px; border-radius: 8px; font-weight: 800; font-size: 0.84rem; background: #ef4444; color: #fff; }
-    .doc-pill.file { background: #3b82f6; }
-    .doc-pill.audio { background: #8b5cf6; }
-    .card-body { padding: 14px 16px; display: flex; flex-direction: column; gap: 8px; flex: 1; }
-    .card-date { font-size: 0.78rem; color: var(--muted); font-weight: 600; }
-    .card-title { font-weight: 700; font-size: 1rem; }
-    .card-desc { font-size: 0.88rem; color: var(--muted); }
-    .card-footer { margin-top: auto; padding-top: 8px; display: flex; gap: 8px; flex-wrap: wrap; }
-    .btn-sm { background: var(--surface-2); border: 1px solid var(--border); color: var(--text); padding: 6px 11px; border-radius: 8px; font-size: 0.8rem; font-weight: 600; cursor: pointer; text-decoration: none; display: inline-block; }
-    .modal { position: fixed; inset: 0; background: rgba(0,0,0,0.85); display: none; align-items: center; justify-content: center; padding: 20px; z-index: 100; }
-    .modal.open { display: flex; }
-    .modal-inner { background: var(--surface); border: 1px solid var(--border); border-radius: 16px; max-width: 960px; width: 100%; overflow: hidden; }
-    .modal-media { background: #000; max-height: 75vh; display: flex; justify-content: center; align-items: center; }
-    .modal-media img, .modal-media video { max-width: 100%; max-height: 75vh; object-fit: contain; }
-    .modal-media iframe { width: 100%; height: 72vh; border: none; background: #fff; }
-    .modal-info { padding: 16px 20px; display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; }
-    footer { text-align: center; padding: 24px; color: var(--muted); font-size: 0.84rem; border-top: 1px solid var(--border); }
+    :root { --bg:#f8fafc; --card:#ffffff; --border:#e2e8f0; --text:#0f172a; --muted:#64748b; --acc:#2563eb; }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    body { font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; background:var(--bg); color:var(--text); line-height:1.55; }
+    .top-announcement { background:#1d4ed8; color:#fff; text-align:center; padding:9px 16px; font-size:.88rem; font-weight:600; }
+    header { border-bottom:1px solid var(--border); background:rgba(255,255,255,.92); backdrop-filter:blur(12px); position:sticky; top:0; z-index:40; }
+    .nav { max-width:1120px; margin:0 auto; padding:14px 20px; display:flex; align-items:center; justify-content:space-between; gap:14px; flex-wrap:wrap; }
+    .brand-wrap { display:flex; align-items:center; gap:12px; }
+    .site-logo { width:44px; height:44px; border-radius:12px; object-fit:cover; }
+    .site-logo-fallback { width:44px; height:44px; border-radius:12px; background:#eff6ff; display:grid; place-items:center; font-size:1.4rem; }
+    .nav h1 { font-size:1.25rem; font-weight:800; color:var(--text); }
+    .nav p { font-size:.83rem; color:var(--muted); }
+    .search { background:#f1f5f9; border:1px solid var(--border); color:var(--text); padding:9px 14px; border-radius:999px; width:230px; max-width:100%; outline:none; }
+    .hero-banner { color:#fff; padding:54px 20px; text-align:center; }
+    .hero-inner { max-width:760px; margin:0 auto; }
+    .hero-inner h2 { font-size:2rem; font-weight:800; margin-bottom:10px; }
+    .hero-inner p { font-size:1.05rem; opacity:.92; }
+    .archive-bar { max-width:1120px; margin:20px auto 0; padding:0 20px; display:flex; align-items:center; justify-content:space-between; gap:12px; flex-wrap:wrap; }
+    .month-select { background:#fff; border:1px solid var(--border); color:var(--text); padding:9px 14px; border-radius:12px; font-weight:700; font-size:.9rem; outline:none; cursor:pointer; }
+    .week-tabs { display:flex; gap:8px; flex-wrap:wrap; }
+    .week-btn { background:#fff; border:1px solid var(--border); color:var(--muted); padding:8px 14px; border-radius:999px; font-size:.84rem; font-weight:700; cursor:pointer; transition:.2s; }
+    .week-btn.active { background:var(--acc); border-color:var(--acc); color:#fff; }
+    main { max-width:1120px; margin:24px auto; padding:0 20px 80px; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(320px,1fr)); gap:22px; }
+    .card { background:var(--card); border:1px solid var(--border); border-radius:16px; overflow:hidden; display:flex; flex-direction:column; box-shadow:0 4px 16px rgba(15,23,42,.04); }
+    .media-wrap { background:#0f172a; aspect-ratio:16/10; display:flex; align-items:center; justify-content:center; }
+    .media-wrap video, .media-wrap img { width:100%; height:100%; object-fit:contain; }
+    .pdf-box { background:#eff6ff; padding:26px 20px; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:10px; text-align:center; border-bottom:1px solid var(--border); }
+    .pdf-btn { display:inline-block; background:var(--acc); color:#fff; text-decoration:none; padding:9px 16px; border-radius:10px; font-size:.86rem; font-weight:700; }
+    .card-body { padding:18px; flex:1; display:flex; flex-direction:column; }
+    .card-top { display:flex; justify-content:space-between; align-items:center; margin-bottom:8px; font-size:.78rem; }
+    .tag { background:#eff6ff; color:#1d4ed8; padding:3px 10px; border-radius:999px; font-weight:700; }
+    .date { color:var(--muted); }
+    .card-body h3 { font-size:1.06rem; margin-bottom:6px; }
+    .card-body p { font-size:.92rem; color:#475569; white-space:pre-line; }
+    .empty { grid-column:1/-1; text-align:center; padding:60px 20px; color:var(--muted); border:1px dashed var(--border); border-radius:16px; background:#fff; }
   </style>
 </head>
 <body>
-<header class="navbar"><div class="nav-inner"><div class="brand"><img src="./uploads/logo_1795939406918_3667.jpg" alt="Logo" style="width:38px;height:38px;border-radius:10px;object-fit:cover;" /><span>Özel Web Sitem</span></div><input class="search-input" id="q" placeholder="İçerik ara..." oninput="render()" /></div></header>
-<section class="banner-wrap"><div class="site-banner" style="background:linear-gradient(135deg, #1d4ed8 0%, #6d28d9 100%);"><div class="banner-overlay"></div><div class="banner-content"><h1>Hoş Geldiniz!</h1><p>En yeni videolar, belgeler ve güncel duyurular burada.</p></div></div></section>
-<main class="grid" id="grid"></main>
-<div class="modal" id="modal" onclick="if(event.target===this) closeModal()"><div class="modal-inner"><div class="modal-media" id="modalMedia"></div><div class="modal-info"><div><div id="modalTitle" style="font-weight:800;"></div><div id="modalDate" style="font-size:0.78rem;color:var(--muted);margin:2px 0;"></div><div id="modalDesc" style="font-size:0.86rem;color:var(--muted);"></div></div><div style="display:flex;gap:8px;"><a id="modalDownload" class="btn-sm" href="#" target="_blank" download>İndir / Aç</a><button class="btn-sm" onclick="closeModal()">Kapat ✕</button></div></div></div></div>
-<footer>Özel Web Sitem</footer>
-<script>
-var ITEMS = [{"id":"ann_1795941258794","type":"announcement","annStyle":"green","pinned":true,"title":"Duyuru","description":"Yeni","fileName":"","filePath":"","relUrl":"","rawUrl":"","createdAt":"2026-11-29T08:34:18.794Z"},{"id":"m_1795938841016_0","type":"image","fileName":"Screenshot_20261128_174328_E-Coll.jpg","fileSizeText":"808.0 KB","filePath":"uploads/1795938838330_Screenshot_20261128_174328_E-Coll.jpg","title":"Screenshot_20261128_174328_E-Coll","description":"","relUrl":"./uploads/1795938838330_Screenshot_20261128_174328_E-Coll.jpg","rawUrl":"https://raw.githubusercontent.com/HEKPROYT/Site/main/uploads/1795938838330_Screenshot_20261128_174328_E-Coll.jpg","createdAt":"2026-11-29T07:54:01.016Z"}];
-function escHtml(s) { return String(s || "").replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;"); }
-function fmtDate(iso) {
-  if (!iso) return "";
-  try { return new Date(iso).toLocaleString("tr-TR", { day:"numeric", month:"short", year:"numeric", hour:"2-digit", minute:"2-digit" }); }
-  catch(e) { return ""; }
-}
-function openItem(id) {
-  var it = ITEMS.find(function(x){ return x.id === id; });
-  if (!it) return;
-  location.hash = "m=" + id;
-  document.getElementById("modalTitle").textContent = it.title || it.fileName || "Duyuru";
-  document.getElementById("modalDate").textContent = fmtDate(it.createdAt);
-  document.getElementById("modalDesc").textContent = it.description || "";
-  var dl = document.getElementById("modalDownload");
-  if (it.relUrl) { dl.style.display = "inline-block"; dl.href = it.relUrl; dl.setAttribute("download", it.fileName || ""); } else { dl.style.display = "none"; }
-  var box = document.getElementById("modalMedia");
-  if (it.type === "announcement") {
-    if (it.relUrl) box.innerHTML = "<img src=\"" + escHtml(it.relUrl) + "\" alt=\"\" />";
-    else box.innerHTML = "<div style=\"padding:36px 28px;color:#fff;width:100%;background:linear-gradient(135deg,#1e3a8a,#312e81);\"><span style=\"display:inline-block;background:rgba(255,255,255,0.2);padding:4px 10px;border-radius:999px;font-size:0.8rem;font-weight:700;margin-bottom:10px;\">📢 DUYURU</span><h2 style=\"font-size:1.5rem;margin-bottom:8px;\">" + escHtml(it.title) + "</h2><p style=\"opacity:0.9;white-space:pre-wrap;\">" + escHtml(it.description) + "</p></div>";
-  }
-  else if (it.type === "video") box.innerHTML = "<video src=\"" + escHtml(it.relUrl) + "\" controls autoplay playsinline></video>";
-  else if (it.type === "image") box.innerHTML = "<img src=\"" + escHtml(it.relUrl) + "\" alt=\"\" />";
-  else if (it.type === "pdf") box.innerHTML = "<iframe src=\"" + escHtml(it.relUrl) + "\"></iframe>";
-  else if (it.type === "audio") box.innerHTML = "<div style=\"padding:40px;width:100%;text-align:center;\"><audio controls autoplay src=\"" + escHtml(it.relUrl) + "\" style=\"width:100%;max-width:500px;\"></audio></div>";
-  else box.innerHTML = "<div style=\"padding:50px 20px;text-align:center;color:#fff;\"><p style=\"font-size:1.2rem;font-weight:700;margin-bottom:12px;\">" + escHtml(it.fileName) + "</p><a class=\"btn-sm\" href=\"" + escHtml(it.relUrl) + "\" download>Dosyayı İndir</a></div>";
-  document.getElementById("modal").classList.add("open");
-}
-function closeModal() {
-  document.getElementById("modal").classList.remove("open");
-  document.getElementById("modalMedia").innerHTML = "";
-  history.replaceState(null, "", location.pathname);
-}
-function copyShare(id) {
-  var url = location.origin + location.pathname + "#m=" + id;
-  navigator.clipboard.writeText(url);
-  alert("Paylaşım linki kopyalandı: " + url);
-}
-function render() {
-  var q = (document.getElementById("q").value || "").toLowerCase();
-  var filtered = ITEMS.filter(function(it) { return !q || ((it.title || "") + " " + (it.description || "") + " " + (it.fileName || "")).toLowerCase().indexOf(q) !== -1; });
-  filtered.sort(function(a, b) { return (b.pinned ? 1 : 0) - (a.pinned ? 1 : 0); });
-  var grid = document.getElementById("grid");
-  if (!filtered.length) { grid.innerHTML = "<p style=\"color:var(--muted);\">Henüz içerik bulunamadı.</p>"; return; }
-  var annHeads = { blue:"#1d4ed8", green:"#047857", yellow:"#b45309", red:"#b91c1c" };
-  grid.innerHTML = filtered.map(function(it) {
-    var dStr = fmtDate(it.createdAt);
-    if (it.type === "announcement") {
-      var hCol = annHeads[it.annStyle] || "#1d4ed8";
-      var imgPart = it.relUrl ? "<div class=\"media-wrap\" data-open=\"" + escHtml(it.id) + "\"><img src=\"" + escHtml(it.relUrl) + "\" alt=\"\" loading=\"lazy\" /></div>" : "";
-      var pinTxt = it.pinned ? "📌 " : "";
-      return "<article class=\"card ann-post\">" +
-        "<div class=\"ann-post-bar\" style=\"background:" + hCol + ";\"><span>" + pinTxt + "📢 DUYURU</span><span>📅 " + escHtml(dStr) + "</span></div>" +
-        imgPart +
-        "<div class=\"card-body\">" +
-          "<div class=\"card-title\" style=\"font-size:1.12rem;\">" + escHtml(it.title || "Duyuru") + "</div>" +
-          (it.description ? "<div class=\"card-desc\" style=\"white-space:pre-wrap;color:var(--text);opacity:0.9;\">" + escHtml(it.description) + "</div>" : "") +
-          "<div class=\"card-footer\">" +
-            "<button class=\"btn-sm\" data-open=\"" + escHtml(it.id) + "\">Gönderiyi Aç</button>" +
-            "<button class=\"btn-sm\" data-copy=\"" + escHtml(it.id) + "\">Link Kopyala</button>" +
-          "</div>" +
-        "</div>" +
-      "</article>";
+  
+  <header>
+    <div class="nav">
+      <div class="brand-wrap">
+        <div class="site-logo-fallback">🌐</div>
+        <div>
+          <h1>Benim Web Sitem</h1>
+          <p>Fotoğraflar, belgeler ve güncel duyurular</p>
+        </div>
+      </div>
+      <input class="search" id="searchInput" type="text" placeholder="Ara..." oninput="filterCards()" />
+    </div>
+  </header>
+
+  
+
+  <section class="archive-bar" id="archiveBar" style="display:none;">
+    <div style="display:flex; align-items:center; gap:10px; flex-wrap:wrap;">
+      <select class="month-select" id="monthSelect" onchange="selectMonth(this.value)"></select>
+      <div class="week-tabs" id="weekTabs"></div>
+    </div>
+  </section>
+
+  <main>
+    <div class="grid" id="grid">
+      <div class="empty">İçerikler yükleniyor...</div>
+    </div>
+  </main>
+
+  <script>
+    const REPO_INFO = { owner: "HEKPROYT", repo: "Site", branch: "main" };
+    let monthsIndex = [];
+    let weeksIndex = [];
+    let activeWeekItems = [];
+
+    function esc(s) {
+      return String(s || '').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
     }
-    var preview = "";
-    if (it.type === "video") preview = "<video src=\"" + escHtml(it.relUrl) + "\" controls preload=\"metadata\" onclick=\"event.stopPropagation()\"></video>";
-    else if (it.type === "image") preview = "<img src=\"" + escHtml(it.relUrl) + "\" alt=\"\" loading=\"lazy\" />";
-    else if (it.type === "pdf") preview = "<div class=\"doc-tile\"><span class=\"doc-pill\">PDF</span><span style=\"font-size:0.85rem;color:#cbd5e1;\">Görüntülemek için tıkla</span></div>";
-    else if (it.type === "audio") preview = "<div class=\"doc-tile\" onclick=\"event.stopPropagation()\"><span class=\"doc-pill audio\">SES</span><audio controls src=\"" + escHtml(it.relUrl) + "\" style=\"width:90%;margin-top:6px;\"></audio></div>";
-    else {
-      var ext = (it.fileName || "").split(".").pop().toUpperCase() || "DOSYA";
-      preview = "<div class=\"doc-tile\"><span class=\"doc-pill file\">" + escHtml(ext) + "</span><span style=\"font-size:0.85rem;color:#cbd5e1;\">" + escHtml(it.fileSizeText || "Dosya") + "</span></div>";
+
+    async function fetchJsonSmart(relPath) {
+      const ts = Date.now();
+      const cleanPath = relPath.replace(/^\/+/, '');
+      const urls = [];
+      if (REPO_INFO.owner && REPO_INFO.repo) {
+        urls.push('https://raw.githubusercontent.com/' + REPO_INFO.owner + '/' + REPO_INFO.repo + '/' + REPO_INFO.branch + '/' + cleanPath + '?t=' + ts);
+      }
+      urls.push('./' + cleanPath + '?t=' + ts);
+
+      for (const u of urls) {
+        try {
+          const r = await fetch(u, { cache: 'no-store' });
+          if (r.ok) return await r.json();
+        } catch (e) {}
+      }
+      return null;
     }
-    var descHtml = it.description ? "<div class=\"card-desc\">" + escHtml(it.description) + "</div>" : "";
-    var openLbl = it.type === "pdf" ? "PDF Oku" : "Aç";
-    return "<article class=\"card\">" +
-      "<div class=\"media-wrap\" data-open=\"" + escHtml(it.id) + "\">" + preview + "</div>" +
-      "<div class=\"card-body\">" +
-        "<div class=\"card-date\">📅 " + escHtml(dStr) + "</div>" +
-        "<div class=\"card-title\">" + escHtml(it.title || it.fileName) + "</div>" + descHtml +
-        "<div class=\"card-footer\">" +
-          "<button class=\"btn-sm\" data-open=\"" + escHtml(it.id) + "\">" + openLbl + "</button>" +
-          "<button class=\"btn-sm\" data-copy=\"" + escHtml(it.id) + "\">Link Kopyala</button>" +
-          "<a class=\"btn-sm\" href=\"" + escHtml(it.relUrl) + "\" target=\"_blank\" download>İndir</a>" +
-        "</div>" +
-      "</div>" +
-    "</article>";
-  }).join("");
-}
-document.getElementById("grid").addEventListener("click", function(e) {
-  var op = e.target.closest("[data-open]");
-  if (op) { openItem(op.getAttribute("data-open")); return; }
-  var cp = e.target.closest("[data-copy]");
-  if (cp) { copyShare(cp.getAttribute("data-copy")); }
-});
-render();
-if (location.hash.indexOf("#m=") === 0) openItem(location.hash.slice(3));
-</script>
+
+    function renderGrid(list) {
+      const grid = document.getElementById('grid');
+      if (!list || list.length === 0) {
+        grid.innerHTML = '<div class="empty">Bu döneme ait paylaşım bulunamadı.</div>';
+        return;
+      }
+      grid.innerHTML = list.map(item => {
+        const srcUrl = item.rawUrl || item.relUrl || '';
+        let topMedia = '';
+        if (item.type === 'video') {
+          topMedia = '<div class="media-wrap"><video src="' + esc(srcUrl) + '" controls playsinline preload="metadata"></video></div>';
+        } else if (item.type === 'image') {
+          topMedia = '<div class="media-wrap"><img src="' + esc(srcUrl) + '" alt="' + esc(item.title) + '" loading="lazy" /></div>';
+        } else if (item.type === 'pdf') {
+          topMedia = '<div class="pdf-box"><div style="font-size:2.4rem;">📄</div><div style="font-weight:700;font-size:.9rem;color:#1e3a8a;">' + esc(item.fileName || 'PDF Belgesi') + '</div><a class="pdf-btn" href="' + esc(srcUrl) + '" target="_blank">Belgeyi Aç / İndir</a></div>';
+        }
+
+        return '<article class="card">' +
+          topMedia +
+          '<div class="card-body">' +
+            '<div class="card-top">' +
+              '<span class="tag">' + esc(item.category || 'Paylaşım') + '</span>' +
+              '<span class="date">' + esc(item.dateStr || '') + '</span>' +
+            '</div>' +
+            '<h3>' + esc(item.title || 'Duyuru') + '</h3>' +
+            (item.desc ? '<p>' + esc(item.desc) + '</p>' : '') +
+          '</div>' +
+        '</article>';
+      }).join('');
+    }
+
+    function filterCards() {
+      const q = (document.getElementById('searchInput').value || '').toLowerCase().trim();
+      if (!q) return renderGrid(activeWeekItems);
+      const filtered = activeWeekItems.filter(item => {
+        const hay = ((item.title || '') + ' ' + (item.desc || '') + ' ' + (item.category || '')).toLowerCase();
+        return hay.includes(q);
+      });
+      renderGrid(filtered);
+    }
+
+    async function selectWeek(weekPath, btnEl) {
+      document.querySelectorAll('.week-btn').forEach(b => b.classList.remove('active'));
+      if (btnEl) btnEl.classList.add('active');
+      const items = await fetchJsonSmart(weekPath);
+      activeWeekItems = Array.isArray(items) ? items : [];
+      filterCards();
+    }
+
+    async function selectMonth(monthKey) {
+      const currentMonthObj = monthsIndex.find(m => m.key === monthKey) || monthsIndex[0];
+      if (!currentMonthObj) return;
+      const wData = await fetchJsonSmart(currentMonthObj.path || ('db/' + currentMonthObj.key + '/index.json'));
+      weeksIndex = (wData && Array.isArray(wData.weeks)) ? wData.weeks : [];
+      const tabsEl = document.getElementById('weekTabs');
+      if (weeksIndex.length === 0) {
+        tabsEl.innerHTML = '';
+        activeWeekItems = [];
+        renderGrid([]);
+        return;
+      }
+      tabsEl.innerHTML = weeksIndex.map((w, idx) =>
+        '<button class="week-btn' + (idx === 0 ? ' active' : '') + '" onclick="selectWeek(\'' + esc(w.path) + '\', this)">' + esc(w.label) + '</button>'
+      ).join('');
+      await selectWeek(weeksIndex[0].path, tabsEl.querySelector('.week-btn'));
+    }
+
+    async function initArchive() {
+      const rootData = await fetchJsonSmart('db/index.json');
+      if (rootData && Array.isArray(rootData.months) && rootData.months.length > 0) {
+        monthsIndex = rootData.months;
+        const bar = document.getElementById('archiveBar');
+        const sel = document.getElementById('monthSelect');
+        bar.style.display = 'flex';
+        sel.innerHTML = monthsIndex.map(m => '<option value="' + esc(m.key) + '">' + esc(m.label) + '</option>').join('');
+        await selectMonth(monthsIndex[0].key);
+        return;
+      }
+      document.getElementById('grid').innerHTML = '<div class="empty">Henüz paylaşım eklenmedi.</div>';
+    }
+
+    initArchive();
+  </script>
 </body>
 </html>
